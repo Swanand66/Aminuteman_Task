@@ -5,7 +5,7 @@ A privacy-first, on-premises CRM system powered by six specialized AI agents des
 Key Features:
 Multi-Agent Architecture: Six specialized AI agents handle lead qualification, customer relationship management, email automation, scheduling, and sales workflow optimization
 
-On-Premises Deployment: All data stays within your infrastructure—no external API calls or cloud dependencies
+On-Premises Deployment: All data stays within your infrastructure no external API calls or cloud dependencies
 
 Privacy-First Design: Built for organizations requiring enterprise-level data security and compliance (GDPR, HIPAA compatible)
 
